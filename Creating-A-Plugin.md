@@ -18,6 +18,7 @@ Method 2
 _Where all your Recipes should go!_
 
 ***
+
 # More on IAnvilRegistry
 
 There are two ways to add a Recipe to the registry.
@@ -26,3 +27,7 @@ There are two ways to add a Recipe to the registry.
 2. addBaseRecipe -- _Adds a recipe that is hardcoded in mod._
 
 The real difference is whether or not players will be able to edit the recipe. If you don't want a recipe to be edited, use the addBaseRecipe function.
+
+***
+
+Final note, the plugins are gathered in the PreInitialization Stage to ensure that your mod will be loaded properly please put "after:anvils;" in your @Mod dependencies. 
