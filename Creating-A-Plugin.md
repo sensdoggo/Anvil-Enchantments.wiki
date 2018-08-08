@@ -30,4 +30,4 @@ The real difference is whether or not players will be able to edit the recipe. I
 
 ***
 
-Final note, the plugins are gathered in the PreInitialization Stage to ensure that your mod will be loaded properly please put "after:anvils;" in your @Mod dependencies. 
+Final note, the plugins are gathered in the PreInitialization Stage to ensure that your mod will be loaded properly please put "before:anvils;" in your @Mod dependencies. 
